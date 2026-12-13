@@ -1,0 +1,38 @@
+{
+  "name": "bb-plugin-wide-sidebar",
+  "version": "0.1.1",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Wide Sidebar",
+    "description": "Widen the sidebar to read more of each thread title, even several levels deep.",
+    "branding": {
+      "icon": "PanelLeft"
+    },
+    "server": "./server.ts",
+    "app": "./app.ts"
+  },
+  "scripts": {
+    "build": "bb plugin build .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "typescript": "~5.9.3"
+  },
+  "bbMarketplace": {
+    "category": "themes-and-appearance",
+    "screenshots": [
+      "./screenshots/nested-threads-before-after.png"
+    ]
+  },
+  "keywords": [
+    "sidebar",
+    "splitter",
+    "nested-threads"
+  ]
+}
